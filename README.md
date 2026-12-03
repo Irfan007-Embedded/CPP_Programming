@@ -14,6 +14,8 @@ A structured collection of **C++** programs covering Object-Oriented Programming
 | 06 | **Multilevel & Multiple Inheritance** | Multi-tier class chain (`A -> B -> C`), multiple inheritance, `virtual` base class | [`06_multilevel_inheritance.cpp`](./06_multilevel_inheritance.cpp) |
 | 07 | **Polymorphism & Virtual Functions** | Function overriding, `virtual` keyword, runtime binding, pure virtual (`= 0`) | [`07_polymorphism_virtual.cpp`](./07_polymorphism_virtual.cpp) |
 | 08 | **Operator Overloading** | Custom behavior for unary (`++`) & binary operators (`+`, `==`) | [`08_operator_overloading.cpp`](./08_operator_overloading.cpp) |
+| 09 | **Exception Handling** | Runtime error handling using `try`, `catch`, `throw`, and `std::exception` | [`09_exception_handling.cpp`](./09_exception_handling.cpp) |
+
 
 
 
