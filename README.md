@@ -1,0 +1,20 @@
+# ⚡ C++ Programming (OOP & Modern C++)
+
+A structured collection of **C++** programs covering Object-Oriented Programming (OOP), constructors, encapsulation, inheritance, polymorphism, operator overloading, and exception handling.
+
+## 📂 Completed Topics
+
+| Sr. No. | Topic | Concepts Covered | Source File |
+| :---: | :--- | :--- | :--- |
+| 01 | **C++ Basics & References** | `iostream` (`cin`/`cout`), `namespace`, reference variables (`&`), pass by reference | [`01_cpp_basics_and_references.cpp`](./01_cpp_basics_and_references.cpp) |
+
+## ⚙️ How to Run
+Uncomment any code block inside the respective `.cpp` file and compile via `g++`:
+```bash
+g++ 01_cpp_basics_and_references.cpp -o app
+./app
+```
+
+## 👨‍💻 Author
+**Irfan** — Embedded Systems & C/C++ Developer  
+🔗 [GitHub Profile](https://github.com/Irfan007-Embedded)
