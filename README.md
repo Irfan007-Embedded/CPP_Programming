@@ -11,6 +11,8 @@ A structured collection of **C++** programs covering Object-Oriented Programming
 | 03 | **Constructors & Destructors** | Default, parameterized, outside-class (`::`) constructors & destructors (`~`) | [`03_constructors_destructors.cpp`](./03_constructors_destructors.cpp) |
 | 04 | **Encapsulation & Friend Functions** | Data hiding (`private`), getters & setters, `friend` functions | [`04_encapsulation.cpp`](./04_encapsulation.cpp) |
 | 05 | **Inheritance (Single & Hierarchical)** | Base & derived classes, `protected` access, code reusability | [`05_inheritance.cpp`](./05_inheritance.cpp) |
+| 06 | **Multilevel & Multiple Inheritance** | Multi-tier class chain (`A -> B -> C`), multiple inheritance, `virtual` base class | [`06_multilevel_inheritance.cpp`](./06_multilevel_inheritance.cpp) |
+
 
 
 
