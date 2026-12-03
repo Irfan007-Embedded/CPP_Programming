@@ -7,6 +7,8 @@ A structured collection of **C++** programs covering Object-Oriented Programming
 | Sr. No. | Topic | Concepts Covered | Source File |
 | :---: | :--- | :--- | :--- |
 | 01 | **C++ Basics & References** | `iostream` (`cin`/`cout`), `namespace`, reference variables (`&`), pass by reference | [`01_cpp_basics_and_references.cpp`](./01_cpp_basics_and_references.cpp) |
+| 02 | **Function Overloading** | Compile-time polymorphism, same function name with different parameter types/counts | [`02_function_overloading.cpp`](./02_function_overloading.cpp) |
+
 
 ## ⚙️ How to Run
 Uncomment any code block inside the respective `.cpp` file and compile via `g++`:
