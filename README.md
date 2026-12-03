@@ -10,6 +10,8 @@ A structured collection of **C++** programs covering Object-Oriented Programming
 | 02 | **Function Overloading** | Compile-time polymorphism, same function name with different parameter types/counts | [`02_function_overloading.cpp`](./02_function_overloading.cpp) |
 | 03 | **Constructors & Destructors** | Default, parameterized, outside-class (`::`) constructors & destructors (`~`) | [`03_constructors_destructors.cpp`](./03_constructors_destructors.cpp) |
 | 04 | **Encapsulation & Friend Functions** | Data hiding (`private`), getters & setters, `friend` functions | [`04_encapsulation.cpp`](./04_encapsulation.cpp) |
+| 05 | **Inheritance (Single & Hierarchical)** | Base & derived classes, `protected` access, code reusability | [`05_inheritance.cpp`](./05_inheritance.cpp) |
+
 
 
 
