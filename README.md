@@ -9,6 +9,8 @@ A structured collection of **C++** programs covering Object-Oriented Programming
 | 01 | **C++ Basics & References** | `iostream` (`cin`/`cout`), `namespace`, reference variables (`&`), pass by reference | [`01_cpp_basics_and_references.cpp`](./01_cpp_basics_and_references.cpp) |
 | 02 | **Function Overloading** | Compile-time polymorphism, same function name with different parameter types/counts | [`02_function_overloading.cpp`](./02_function_overloading.cpp) |
 | 03 | **Constructors & Destructors** | Default, parameterized, outside-class (`::`) constructors & destructors (`~`) | [`03_constructors_destructors.cpp`](./03_constructors_destructors.cpp) |
+| 04 | **Encapsulation & Friend Functions** | Data hiding (`private`), getters & setters, `friend` functions | [`04_encapsulation.cpp`](./04_encapsulation.cpp) |
+
 
 
 
