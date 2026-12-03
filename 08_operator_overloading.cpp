@@ -1,144 +1,147 @@
-/*
-#include<iostream>
-using namespace std;
-
-int main()
-{
-    int age;
-
-    cout<<"enter the age, to check the vote eligibility"<<endl;
-    cin>>age;
-
-    try
-    {
-        if(age>= 18)  //16
-        cout<<"access granted, you can eligible for vote"<<endl;
-        else
-        throw age;
-
-    }
-    catch(const int x)  // x = 16
-    {
-        cerr<<"Error: access denied - you can not vote"<<endl;
-        cerr<<"Note: your age is:"<<x<<endl;
-        cerr<<"Suggestion: age must be atleast 18"<<endl;
-
-    }
-    return 0;
-
-}
-
-
-//Generate the error code
-
-
-#include<iostream>
-using namespace std;
-
-int main()
-{
-    int age;
-
-    cout<<"enter the age, to check the vote eligibility"<<endl;
-    cin>>age;
-
-    try
-    {
-        if(age>= 18)  //16
-        cout<<"access granted, you can eligible for vote"<<endl;
-        else
-        throw 505;
-
-    }
-    catch(const int x)  // x = 16
-    {
-        cerr<<"Error code:"<< x<< "\naccess denied - you can not vote"<<endl;
-        cerr<<"Note: your age is:"<<x<<endl;
-        cerr<<"Suggestion: age must be atleast 18"<<endl;
-
-    }
-    return 0;
-
-}
-
-*/
 
 /*
-#include<iostream>
+#include<stdio.h>
+
+
 using namespace std;
+
+class operation
+{
+
+    public:
+
+    int math(int a, int b)
+    {
+        return a+b;
+    }
+    double math(double x, double y)
+    {
+        return x/y;
+
+    }
+
+};
 
 int main()
 {
-    int age;
+    int num1, num2;
+}
 
-    cout<<"enter the age, to check the vote eligibility"<<endl;
-    cin>>age;
 
-    try
+#include<iostream>
+
+using namespace std;
+class operation
+{
+    private:
+    int a;
+    public:
+    void get_data()
     {
-        if(age>= 18)  //16
-        cout<<"access granted, you can eligible for vote"<<endl;
-        else
-        throw 505;
+        cout<<"enter the value od a:";
+        cin>>a;
 
     }
-    catch(...)  // x = 16
+    void put_data()
     {
-        cerr<<"Error access denied - you can not vote"<<endl;
-        
-        cerr<<"Suggestion: age must be atleast 18"<<endl;
-
+        cout<<"value of a :"<<a<<endl;
+    
     }
-    return 0;
+
+    // operation overloading definition
+
+    operation operator + (operation y)
+    {
+        operation z;
+
+        z.a = a + y.a ; // z.a = x.a + y.a
+        // 30 = 10  +  20
+        return z;
+    }
+
+};
+
+int main()
+{
+    operation x,y,z;   //create an 3 object
+
+    x.get_data();  //x.a = 10
+    y.get_data();  //y.a = 20
+
+    x.put_data();
+    y.put_data();
+
+    z = x + y;
+
+   
+
+    z.put_data();
+     return 0;
 
 }
 
 
-Note - 
-If you dont khnow the  throw type used in try block, 
-then you can yuse the three dots(...) inside the catch block,
-which will handle any rypes of exceptions.
+/*Write a program perform the devision
+ of tow object 
+using operator overloading 
 
-
-
-
-Task - write a program in c++, accept the numerator and
- de numerator, perform the devision,
-if deno is zero throw an error(exception) 
-
-*/
 
 #include<iostream>
 using namespace std;
 
+class operation
+{
+private:
+    int a;
+
+public:
+
+    void get_data()
+    {
+        cout << "enter the value of a: ";
+        cin >> a;
+    }
+
+    void put_data()
+    {
+        cout << "value of a: " << a << endl;
+    }
+
+    // operator overloading definition
+    operation operator / (operation y)
+    {
+        operation z;
+
+        z.a = a / y.a;
+
+        return z;
+    }
+};
+
 int main()
 {
-    int numerator, denominator;
-    float result;
+    operation x, y, z;
 
-    cout << "Enter numerator: ";
-    cin >> numerator;
+    x.get_data();
+    y.get_data();
 
-    cout << "Enter denominator: ";
-    cin >> denominator;
+    x.put_data();
+    y.put_data();
 
-    try
-    {
-        if(denominator == 0)
-        {
-            throw 505;
-        }
+    z = x / y;
 
-        result = (float)numerator / denominator;
-
-        cout << "Division = " << result << endl;
-    }
-
-    catch(const int x)
-    {
-        cout << "Error code: " << x << endl;
-        cout << "Error: Denominator cannot be zero" << endl;
-    }
+    z.put_data();
 
     return 0;
+}
+*/
+
+#include<iostream>
+using namespace std;
+class parent:
+
+{
+    
+
+
 }
